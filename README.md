@@ -21,7 +21,6 @@
 | 🏷️ | **AHMS: Asset & Hardware Management System**<br><sub>Riseup Labs · internal</sub> | Who holds which device, and everything that happens to it: handovers, tickets, repairs, losses, exit clearances, audits, reports. | `FastAPI` `PostgreSQL` `Redis` `Vue 3` `Docker` |
 | 📰 | **PosterCraft: Jobs Poster Automation**<br><sub>Riseup Labs · internal</sub> | Built the jobs-poster generation module (alongside the existing blog-post generator) and wired it into an automated workflow that publishes straight to the company's Facebook and LinkedIn pages. | `Workflow automation` `Facebook Graph API` `LinkedIn API` |
 | ✂️ | **Clipping-Path Automation Tool**<br><sub>Riseup Labs · internal</sub> | Internal tool automating repetitive photo-retouching work: open-model segmentation → vector clipping paths → Photoshop writes PSD/TIFF/PNG → automatic QA gate. | `Python` `BiRefNet` `FastAPI` `Photoshop COM` |
-| 📇 | **Nexus Suite CRM**<br><sub>client · private</sub> | One React codebase on web, Windows and macOS: CRM, Kanban projects, role-based access, Swagger, wired into the clipping pipeline. | `Laravel 12` `React 18` `Electron` |
 | 💬 | [**SupportSync**](https://github.com/Taif66123/SupportSync) | Real-time support desk: tickets plus live agent chat, JWT auth, migrations, ADRs. | `FastAPI` `SQLModel` `React` |
 | 🛂 | [**sticker-visa-autofiller**](https://github.com/Taif6612/sticker-visa-autofiller) | MV3 Chrome extension that fills saved profiles into any form: plain HTML, SPAs, Google Forms. | `JavaScript` `Supabase` |
 
