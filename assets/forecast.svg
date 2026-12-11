@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="300" viewBox="0 0 440 300">
+  <style>
+    .m{font-family:'JetBrains Mono','Fira Code',Consolas,monospace}
+    .obs{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3s ease-out .4s forwards}
+    .pred{stroke-dasharray:6 6;opacity:0;animation:fade .8s 3.2s forwards}
+    .band{opacity:0;animation:fade 1s 3.4s forwards}
+    .zone{opacity:0;animation:pulse 2.4s 4s infinite}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes fade{to{opacity:1}}
+    @keyframes pulse{0%,100%{opacity:.15}50%{opacity:.45}}
+    .pt{opacity:0;animation:fade .3s forwards}
+  </style>
+  <rect width="440" height="300" rx="12" fill="#0b1220" stroke="#1e3a5f"/>
+  <text x="18" y="30" class="m" font-size="12" fill="#7dd3fc">nabaganga_water_level.forecast()</text>
+  <text x="18" y="48" class="m" font-size="10" fill="#64748b">observed ── predicted - - drought window ░</text>
+  <!-- grid -->
+  <g stroke="#1e293b">
+    <line x1="40" y1="80" x2="420" y2="80"/><line x1="40" y1="130" x2="420" y2="130"/>
+    <line x1="40" y1="180" x2="420" y2="180"/><line x1="40" y1="230" x2="420" y2="230"/>
+  </g>
+  <g class="m" font-size="9" fill="#475569"><text x="14" y="84">6m</text><text x="14" y="134">4m</text><text x="14" y="184">2m</text><text x="14" y="234">0m</text></g>
+  <!-- drought zone -->
+  <rect class="zone" x="230" y="70" width="90" height="165" fill="#f59e0b"/>
+  <text x="275" y="262" text-anchor="middle" class="m" font-size="9" fill="#fbbf24">drought</text>
+  <!-- confidence band -->
+  <path class="band" fill="#38bdf8" fill-opacity=".12" d="M300 175 C330 160 360 140 420 120 L420 160 C360 175 330 195 300 205Z"/>
+  <!-- observed -->
+  <path class="obs" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"
+    d="M40 150 C60 120 80 110 100 125 S140 100 160 115 S200 140 220 160 S250 205 270 210 S295 200 300 190"/>
+  <!-- predicted -->
+  <path class="pred" fill="none" stroke="#a78bfa" stroke-width="2.5"
+    d="M300 190 C330 175 360 155 420 140"/>
+  <!-- dots -->
+  <g fill="#e0f2fe">
+    <circle class="pt" cx="100" cy="125" r="3" style="animation-delay:1.2s"/>
+    <circle class="pt" cx="160" cy="115" r="3" style="animation-delay:1.8s"/>
+    <circle class="pt" cx="220" cy="160" r="3" style="animation-delay:2.4s"/>
+    <circle class="pt" cx="270" cy="210" r="3" style="animation-delay:2.9s"/>
+  </g>
+  <text x="420" y="288" text-anchor="end" class="m pt" font-size="10" fill="#34d399" style="animation-delay:4s">IEEE ICOIICS '25 · ICSADL '26</text>
+</svg>
